@@ -1,0 +1,7 @@
+#dataset.pth filter=lfs diff=lfs merge=lfs -text
+dataset.pth.part.00 filter=lfs diff=lfs merge=lfs -text
+dataset.pth.part.01 filter=lfs diff=lfs merge=lfs -text
+dataset.pth.part.02 filter=lfs diff=lfs merge=lfs -text
+dataset.pth.part.03 filter=lfs diff=lfs merge=lfs -text
+dataset.pth.part.04 filter=lfs diff=lfs merge=lfs -text
+dataset.pth.part.05 filter=lfs diff=lfs merge=lfs -text

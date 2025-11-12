@@ -1,0 +1,5 @@
+_unused/
+.ipynb_checkpoints/
+aparent-resnet/
+prepared_data/
+dataset.pth
